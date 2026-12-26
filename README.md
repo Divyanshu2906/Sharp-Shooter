@@ -61,4 +61,20 @@ In this shooter, the player must make decisions: each weapon is different from t
 
 **Web build:** https://divyanshu-khoiya29.itch.io/sharp-shooter
 
+**Gameplay video:** https://youtu.be/pAxDal3rvNo
+
 **Note:** Play windows build for better visuals
+
+
+##Screenshots
+
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-26 151851" src="https://github.com/user-attachments/assets/93bdf3f9-341e-436a-9494-d6434157e61f" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-26 151856" src="https://github.com/user-attachments/assets/b637bb49-2334-4fb5-ad7b-0d24b0039595" />
+
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-26 151920" src="https://github.com/user-attachments/assets/2a440e6d-f66d-4948-8202-9da338bcfd24" />
+
+
+
